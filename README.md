@@ -6,7 +6,12 @@
 Un lecteur de livres léger : ePub, FB2 et MOBI.<br>
 Windows et Ubuntu</p>
 
-<p align="center"><strong>Bientôt disponible.</strong></p>
+<p align="center">Rouvre chaque livre là où vous l'avez laissé.</p>
+
+<p align="center">
+  <a href="https://github.com/Gitnmercury/Aline/releases/latest/download/Aline.exe"><strong>Télécharger pour Windows</strong></a> ·
+  <a href="https://github.com/Gitnmercury/Aline/releases/latest"><strong>Paquet Ubuntu (.deb)</strong></a>
+</p>
 
 <p align="center">
   <picture>
@@ -17,8 +22,8 @@ Windows et Ubuntu</p>
 
 ## Lire
 
-Un livre s'ouvre sur deux pages côte à côte, ou une seule dans une fenêtre étroite. Il se rouvre au passage où vous
-l'avez laissé, et Aline propose d'ouvrir vos livres par défaut.
+Un livre s'ouvre sur deux pages côte à côte, ou une seule dans une fenêtre étroite. Aline propose d'ouvrir vos
+livres par défaut.
 
 <p align="center"><img src="captures/lecture_clair.png" alt="Deux pages d'un livre sur papier clair" width="860"></p>
 
@@ -34,6 +39,14 @@ Cinq tailles de texte, quatre polices (dont OpenDyslexic), papier clair, sépia 
 
 ePub, FB2 et MOBI (MOBI 6 / PalmDoc), **sans protection**. Les livres protégés (DRM), AZW3 / KF8, les MOBI
 compressés en Huffman, le PDF et les bandes dessinées en images (CBZ) ne s'ouvrent pas.
+
+## Installer
+
+- Windows : lancez `Aline.exe`. Il n'est pas signé : si Windows affiche « Windows a protégé votre ordinateur »,
+  « Informations complémentaires » puis « Exécuter quand même ».
+- Ubuntu : `sudo apt install ./aline_1.0.0_all.deb`
+
+Empreintes SHA-256 : fichier `SHA256SUMS.txt` de la [dernière version](https://github.com/Gitnmercury/Aline/releases/latest).
 
 ## Léger
 
