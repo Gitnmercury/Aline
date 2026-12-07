@@ -28,15 +28,17 @@ livres par défaut.
 Surlignez en trois teintes et annotez : glissez sur les mots. Un clic sur un mot propose « Rechercher avec Le Robert »,
 qui ouvre sa définition dans votre navigateur. Surlignages et notes sont gardés à part, le livre n'est pas modifié.
 
+<p align="center"><img src="captures/surlignages.png" alt="Des passages surlignés en trois teintes et la bulle d'un mot : sa note, Rechercher avec Le Robert, Effacer" width="860"></p>
+
 <p align="center"><img src="captures/lecture_clair.png" alt="Deux pages d'un livre sur papier clair" width="860"></p>
 
 Le sommaire mène au chapitre voulu, et la recherche retrouve un mot dans tout le livre.
 
 <p align="center"><img src="captures/sommaire_sombre.png" alt="Le sommaire ouvert sur papier sombre" width="860"></p>
 
-Cinq tailles de texte, quatre polices (dont OpenDyslexic), papier clair, sépia ou sombre.
+Cinq tailles de texte, quatre polices (dont OpenDyslexic), papier clair, sépia ou sombre ; une ou deux pages.
 
-<p align="center"><img src="captures/confort_sepia.png" alt="Le panneau Confort de lecture sur papier sépia : taille, police, papier" width="860"></p>
+<p align="center"><img src="captures/confort_sepia.png" alt="Le panneau Confort de lecture sur papier sépia : taille, police, papier, pages" width="860"></p>
 
 ## Formats
 
@@ -68,4 +70,4 @@ Questions : [apps@ohtna.fr](mailto:apps@ohtna.fr)
 
 Application réalisée par Anthony BELKACEM EI, assistée par IA : Claude Code (Anthropic).
 
-<sub>Les livres montrés sur les images sont fictifs.</sub>
+<sub>Les livres montrés sur les images sont fictifs, sauf les extraits de Victor Hugo et de Gustave Flaubert (domaine public).</sub>
