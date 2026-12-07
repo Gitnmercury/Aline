@@ -22,8 +22,11 @@ Windows et Ubuntu</p>
 
 ## Lire
 
-Un livre s'ouvre sur deux pages côte à côte, ou une seule dans une fenêtre étroite. Aline propose d'ouvrir vos
+Un livre s'ouvre sur deux pages côte à côte, ou une seule, au choix ou dans une fenêtre étroite. Aline propose d'ouvrir vos
 livres par défaut.
+
+Surlignez en trois teintes et annotez : glissez sur les mots. Un clic sur un mot propose « Rechercher avec Le Robert »,
+qui ouvre sa définition dans votre navigateur. Surlignages et notes sont gardés à part, le livre n'est pas modifié.
 
 <p align="center"><img src="captures/lecture_clair.png" alt="Deux pages d'un livre sur papier clair" width="860"></p>
 
@@ -44,14 +47,14 @@ compressés en Huffman, le PDF et les bandes dessinées en images (CBZ) ne s'ouv
 
 - Windows : lancez `Aline.exe`. Il n'est pas signé : si Windows affiche « Windows a protégé votre ordinateur »,
   « Informations complémentaires » puis « Exécuter quand même ».
-- Ubuntu : `sudo apt install ./aline_1.0.0_all.deb`
+- Ubuntu : `sudo apt install ./aline_1.1.0_all.deb`
 
 Empreintes SHA-256 : fichier `SHA256SUMS.txt` de la [dernière version](https://github.com/Gitnmercury/Aline/releases/latest).
 
 ## Léger
 
-- Windows 10 ou 11 : un seul fichier d'environ 550 Ko, sans installation (.NET Framework 4.8, intégré à Windows).
-- Ubuntu : un paquet `.deb` d'environ 330 Ko (dépend de `python3-tk` ; `python3-pil.imagetk`, facultatif, pour la couverture).
+- Windows 10 ou 11 : un seul fichier d'environ 570 Ko, sans installation (.NET Framework 4.8, intégré à Windows).
+- Ubuntu : un paquet `.deb` d'environ 335 Ko (dépend de `python3-tk` ; `python3-pil.imagetk`, facultatif, pour la couverture).
 
 ## Vos données
 
