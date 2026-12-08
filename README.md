@@ -49,7 +49,7 @@ compressés en Huffman, le PDF et les bandes dessinées en images (CBZ) ne s'ouv
 
 - Windows : lancez `Aline.exe`. Il n'est pas signé : si Windows affiche « Windows a protégé votre ordinateur »,
   « Informations complémentaires » puis « Exécuter quand même ».
-- Ubuntu : `sudo apt install ./aline_1.1.0_all.deb`
+- Ubuntu : `sudo apt install ./aline_1.1.0.a_all.deb`
 
 Empreintes SHA-256 : fichier `SHA256SUMS.txt` de la [dernière version](https://github.com/Gitnmercury/Aline/releases/latest).
 
