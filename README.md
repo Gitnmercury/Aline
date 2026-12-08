@@ -9,8 +9,8 @@ Windows et Ubuntu</p>
 <p align="center">Rouvre chaque livre là où vous l'avez laissé.</p>
 
 <p align="center">
-  <a href="https://github.com/Gitnmercury/Aline/releases/latest/download/Aline.exe"><strong>Télécharger pour Windows</strong></a> ·
-  <a href="https://github.com/Gitnmercury/Aline/releases/latest"><strong>Paquet Ubuntu (.deb)</strong></a>
+  <a href="https://github.com/OhtnaStudio/Aline/releases/latest/download/Aline.exe"><strong>Télécharger pour Windows</strong></a> ·
+  <a href="https://github.com/OhtnaStudio/Aline/releases/latest"><strong>Paquet Ubuntu (.deb)</strong></a>
 </p>
 
 <p align="center">
@@ -51,7 +51,7 @@ compressés en Huffman, le PDF et les bandes dessinées en images (CBZ) ne s'ouv
   « Informations complémentaires » puis « Exécuter quand même ».
 - Ubuntu : `sudo apt install ./aline_1.1.0.a_all.deb`
 
-Empreintes SHA-256 : fichier `SHA256SUMS.txt` de la [dernière version](https://github.com/Gitnmercury/Aline/releases/latest).
+Empreintes SHA-256 : fichier `SHA256SUMS.txt` de la [dernière version](https://github.com/OhtnaStudio/Aline/releases/latest).
 
 ## Léger
 
